@@ -20,6 +20,8 @@ import sys
 GATE_MIN = 1
 GATE_MAX = 120
 
+# The advice sentence is kept as three fragments and joined at run time,
+# so the program itself builds the line it validates and writes.
 OPENING = "Begin with whatever is in front of you, "
 MIDDLE = "finish it, and let the finished thing "
 CLOSING = "be your first foothold."
